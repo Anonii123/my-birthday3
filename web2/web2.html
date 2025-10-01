@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bữa tiệc sinh nhật Nguyễn Văn An</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div id="messageBox" class="messageBox"></div>
+        
+
+        <div class="buttons" id="startBtn">
+            <button id="startParty">Hãy bắt đầu bữa tiệc nào 🎉</button>
+        </div>
+
+        <div class="buttons" id="choiceBox" style="display:none;">
+            <button id="yesConfess">Xem lời tâm sự của mình</button>
+            <button id="noConfess">Không xem lời tâm sự</button>
+        </div>
+
+        <div id="partyScene" class="partyScene" style="display:none;">
+            <img src="552581661_800972529763672_841224655832403287_n.jpg" id="birthdayImg" alt="Sinh nhật Nguyễn Văn An">
+            <audio id="birthdayMusic" src="happy_birthday.mp3"></audio>
+            <audio id="applause" src="applause.mp3"></audio>
+            <div id="confettiContainer"></div>
+            <h1 id="partyTitle" class="partyTitle">🎉 Chúc mừng sinh nhật Nguyễn Văn An 🎉</h1>
+            <div id="thanksParents" class="thanksParents" style="display:none;">
+                <p>Cảm ơn Ba Mẹ đã sinh ra con 💖</p>
+                <p>Trong quá khứ con hơi ngỗ nghịch nhưng ba mẹ vẫn chăm sóc con</p>
+                <p>Con luôn biết ơn và yêu Ba Mẹ ❤️</p>
+                <p>Hẹn gặp lại mọi người vào dịp không xa!</p>
+            </div>
+
+
+        </div>
+            <!-- Nút Liên Hệ -->
+            <button id="contactBtn"
+                style="display:none; position:fixed; bottom:20px; right:20px; z-index:1000; background:#00ffcc; color:#000; padding:10px 20px; border-radius:10px; font-weight:bold; cursor:pointer;">
+                Liên Hệ
+            </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
